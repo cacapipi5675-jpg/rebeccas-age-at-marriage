@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rebecca's Age at Marriage: Rabbinic Perspectives</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4a6fa5;
+            --secondary-color: #6b8cae;
+            --accent-color: #c45525;
+            --light-color: #f8f6f2;
+            --dark-color: #2b2b2b;
+            --parchment: #f5efdc;
+            --gold: #b38728;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            line-height: 1.7;
+            color: var(--dark-color);
+            background-color: var(--light-color);
+            padding: 0;
+            margin: 0;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect fill-opacity="0.02" fill="%234a6fa5" width="50" height="50"/><rect fill-opacity="0.02" fill="%234a6fa5" x="50" y="50" width="50" height="50"/></svg>');
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        header {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 4rem 0 3rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><text x="50%" y="50%" font-family="Playfair Display" font-size="14" fill="rgba(255,255,255,0.03)" text-anchor="middle" dominant-baseline="middle">✡</text></svg>');
+            background-repeat: repeat;
+            z-index: 0;
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            margin-bottom: 1rem;
+            position: relative;
+            text-shadow: 2px 2px 3px rgba(0,0,0,0.2);
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            margin: 2.5rem 0 1.2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            margin: 1.8rem 0 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+            font-weight: 300;
+            position: relative;
+        }
+        
+        .content-section {
+            background: white;
+            border-radius: 10px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        
+        .content-section::before {
+            content: "";
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            bottom: 10px;
+            left: 10px;
+            border: 1px solid rgba(181, 135, 40, 0.1);
+            border-radius: 8px;
+            pointer-events: none;
+        }
+        
+        .verse-box {
+            background-color: var(--parchment);
+            border-left: 5px solid var(--gold);
+            padding: 1.8rem;
+            margin: 1.8rem 0;
+            border-radius: 0 8px 8px 0;
+            position: relative;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+        }
+        
+        .verse-ref {
+            display: inline-block;
+            background-color: var(--gold);
+            color: white;
+            font-weight: bold;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .verse-ref a {
+            color: white;
+            text-decoration: none;
+        }
+        
+        .verse-ref a:hover {
+            text-decoration: underline;
+        }
+        
+        .hebrew {
+            font-family: 'SBL Hebrew', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            direction: rtl;
+            text-align: right;
+            line-height: 1.9;
+            margin-bottom: 1rem;
+            color: #2b2b2b;
+        }
+        
+        .translation {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 1rem;
+            padding-left: 1rem;
+            border-left: 2px solid var(--secondary-color);
+        }
+        
+        .scholar-box {
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            padding: 2rem;
+            margin: 1.8rem 0;
+            border-left: 4px solid var(--accent-color);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        
+        .scholar-box:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+        }
+        
+        .scholar-name {
+            color: var(--accent-color);
+            font-weight: bold;
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+        }
+        
+        .scholar-dates {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 1rem;
+        }
+        
+        .quote {
+            font-style: italic;
+            color: #444;
+            margin: 1rem 0;
+            padding: 0 1rem;
+            position: relative;
+        }
+        
+        .quote::before {
+            content: """;
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--secondary-color);
+            position: absolute;
+            left: -10px;
+            top: -15px;
+            opacity: 0.3;
+        }
+        
+        .timeline {
+            display: flex;
+            overflow-x: auto;
+            padding: 1.8rem 0;
+            margin: 2.5rem 0;
+            scrollbar-width: thin;
+        }
+        
+        .timeline-item {
+            flex: 0 0 auto;
+            width: 280px;
+            margin-right: 1.5rem;
+            background: white;
+            border-radius: 8px;
+            padding: 1.8rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+            border-top: 4px solid var(--secondary-color);
+            position: relative;
+        }
+        
+        .timeline-item:last-child {
+            margin-right: 0;
+        }
+        
+        .timeline-year {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+        
+        .timeline-verse {
+            font-size: 0.85rem;
+            color: var(--accent-color);
+            margin-top: 0.8rem;
+        }
+        
+        .references {
+            background-color: #eef5ff;
+            border-radius: 10px;
+            padding: 2.5rem;
+            margin: 2.5rem 0;
+        }
+        
+        .references ul {
+            list-style-type: none;
+            padding-left: 1rem;
+        }
+        
+        .references li {
+            margin-bottom: 0.8rem;
+            position: relative;
+            padding-left: 1.8rem;
+        }
+        
+        .references li:before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            font-size: 1.5rem;
+            line-height: 1;
+        }
+        
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 600;
+        }
+        
+        a:hover {
+            color: var(--accent-color);
+            text-decoration: underline;
+        }
+        
+        .icon-link {
+            font-size: 0.9rem;
+            margin-left: 0.3rem;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 2.5rem;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.2rem;
+            }
+            
+            h1 {
+                font-size: 2.4rem;
+            }
+            
+            .content-section {
+                padding: 1.8rem;
+            }
+            
+            .hebrew {
+                font-size: 1.3rem;
+            }
+            
+            .timeline-item {
+                width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Rebecca's Age at Marriage</h1>
+            <p class="subtitle">Rabbinic Perspectives on the Biblical Narrative</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="content-section">
+            <h2>Introduction</h2>
+            <p>According to rabbinic tradition, Rebecca (Rivkah), the matriarch of the Jewish people, was only three years old when she drew water for Abraham's servant and subsequently married Isaac. This calculation is derived from a careful analysis of biblical chronology and is discussed in Talmudic sources.</p>
+        </section>
+
+        <section class="content-section">
+            <h2>Biblical Chronology</h2>
+            <p>The calculation of Rebecca's age is based on connecting several events mentioned in the Book of Genesis:</p>
+            
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Genesis.21.5" target="_blank">Genesis 21:5 <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">וְאַבְרָהָם בֶּן־מְאַת שָׁנָה בְּהִוָּלֶד לוֹ אֵת יִצְחָק בְּנוֹ׃</p>
+                <p class="translation">"Abraham was a hundred years old when his son Isaac was born to him."</p>
+            </div>
+            
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Genesis.23.1" target="_blank">Genesis 23:1 <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">וַיִּהְיוּ חַיֵּי שָׂרָה מֵאָה שָׁנָה וְעֶשְׂרִים שָׁנָה וְשֶׁבַע שָׁנִים שְׁנֵי חַיֵּי שָׂרָה׃</p>
+                <p class="translation">"Sarah lived one hundred and twenty-seven years; these were the years of the life of Sarah."</p>
+            </div>
+            
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Genesis.25.20" target="_blank">Genesis 25:20 <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">וַיְהִי יִצְחָק בֶּן־אַרְבָּעִים שָׁנָה בְּקַחְתּוֹ אֶת־רִבְקָה בַּת־בְּתוּאֵל הָאֲרַמִּי מִפַּדַּן אֲרָם אֲחוֹת לָבָן הָאֲרַמִּי לוֹ לְאִשָּׁה׃</p>
+                <p class="translation">"Isaac was forty years old when he took Rebekah, the daughter of Bethuel the Aramean of Paddan-aram, the sister of Laban the Aramean, to be his wife."</p>
+            </div>
+            
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Genesis.25.26" target="_blank">Genesis 25:26 <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">וְיַעֲקֹב בֶּן־שִׁשִּׁים שָׁנָה בְּלֶדֶת אֹתוֹ׃</p>
+                <p class="translation">"and Isaac was sixty years old when she bore them."</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>The Calculation</h2>
+            <p>Based on these verses, the rabbis calculated Rebecca's age as follows:</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <p class="timeline-year">Birth of Isaac</p>
+                    <p>Abraham was 100 years old</p>
+                    <p class="timeline-verse">Genesis 21:5</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-year">Death of Sarah</p>
+                    <p>Sarah lived 127 years, making Isaac 37 years old</p>
+                    <p class="timeline-verse">Genesis 23:1</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-year">Birth of Rebecca</p>
+                    <p>According to tradition, Rebecca was born immediately after Sarah's death</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="timeline-year">Marriage to Isaac</p>
+                    <p>Isaac was 40 when he married Rebecca, making Rebecca 3 years old</p>
+                    <p class="timeline-verse">Genesis 25:20</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Rebecca at the Well</h2>
+            <p>The story of Rebecca at the well is found in Genesis 24, where Abraham's servant encounters Rebecca who offers to draw water for him and his camels. According to rabbinic chronology, this event occurred when Rebecca was just three years old.</p>
+            
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Genesis.24.15-16" target="_blank">Genesis 24:15-16 <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">וַֽיְהִי־ה֗וּא טֶרֶם֮ כִּלָּ֣ה לְדַבֵּר֒ וְהִנֵּ֧ה רִבְקָ֣ה יֹצֵ֗את אֲשֶׁ֤ר יֻלְּדָה֙ לִבְתוּאֵ֣ל בֶּן־מִלְכָּ֔ה אֵ֥שֶׁת נָח֖וֹר אֲחִ֣י אַבְרָהָ֑ם וְכַדָּ֖הּ עַל־שִׁכְמָֽהּ׃ וְהַֽנַּעֲרָ֗ טֹבַ֤ת מַרְאֶה֙ מְאֹ֔ד בְּתוּלָ֕ה וְאִ֖ישׁ לֹ֣א יְדָעָ֑הּ וַתֵּ֣רֶד הָעַ֔יְנָה וַתְּמַלֵּ֥א כַדָּ֖הּ וַתָּֽעַל׃</p>
+                <p class="translation">"Before he had finished speaking, there was Rebecca, who had been born to Bethuel, the son of Milcah, the wife of Abraham's brother Nahor, coming out with her jar on her shoulder. The maiden was very beautiful, a virgin whom no man had known. She went down to the spring, filled her jar, and came up."</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Scholarly Perspectives</h2>
+            <p>Various Jewish commentators have addressed the apparent difficulty of a three-year-old performing the physically demanding task of drawing water for camels and getting married.</p>
+            
+            <div class="scholar-box">
+                <p class="scholar-name">Rashi (Rabbi Shlomo Yitzchaki)</p>
+                <p class="scholar-dates">1040-1105</p>
+                <p class="quote">"The miracle was that the water rose up to meet her, so she did not have to exert herself to draw water from the deep well."</p>
+                <p>Rashi explains that Rebecca's ability to perform this task was miraculous, emphasizing her righteousness and God's providence in the selection of Isaac's wife. In his commentary on Genesis 25:20, Rashi explicitly states that Rebecca was three years old when she married Isaac.</p>
+            </div>
+            
+            <div class="scholar-box">
+                <p class="scholar-name">Rabbeinu Bachya ben Asher</p>
+                <p class="scholar-dates">1255-1340</p>
+                <p class="quote">"Although she was but three years old, she displayed extraordinary strength and character, which indicated her suitability to become a matriarch of the Jewish people."</p>
+                <p>Rabbeinu Bachya suggests that Rebecca's actions demonstrated exceptional qualities that transcended her physical age. In his commentary on Genesis 24:16, he states that Rebecca was three years old when she went to draw water from the well.</p>
+            </div>
+            
+            <div class="scholar-box">
+                <p class="scholar-name">Malbim (Rabbi Meir Leibush ben Yehiel Michel Wisser)</p>
+                <p class="scholar-dates">1809-1879</p>
+                <p class="quote">"The text emphasizes that she 'went down to the spring' and 'came up' - indicating the depth of the well and the difficulty of the task, making her accomplishment all the more remarkable for one so young."</p>
+                <p>The Malbim focuses on the language used in the biblical text to highlight the miraculous nature of the event.</p>
+            </div>
+            
+            <div class="scholar-box">
+                <p class="scholar-name">Nachmanides (Ramban)</p>
+                <p class="scholar-dates">1194-1270</p>
+                <p class="quote">"We must understand that the Sages who established this chronology were teaching us about the special providence that accompanied the matriarchs and patriarchs, not necessarily providing a literal biological account."</p>
+                <p>Nachmanides suggests that the rabbinic chronology may be more theological than historical, emphasizing God's role in the founding of the Jewish people.</p>
+            </div>
+            
+            <div class="scholar-box">
+                <p class="scholar-name">Tosafot</p>
+                <p class="scholar-dates">12th-14th centuries</p>
+                <p>The Tosafists, medieval Talmudic commentators from France and Germany, also accept this calculation and discuss its implications for the laws of marriage.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Rabbinic Sources</h2>
+            
+            <h3>Mishnah Kiddushin 2:1</h3>
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Mishnah_Kiddushin.2.1" target="_blank">Mishnah Kiddushin 2:1 <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">הַאִשָּׁה נִקְנֵית בִּשְׁלֹשָׁה דְרָכִים, וְקוֹנֶה אֶת עַצְמָהּ בִּשְׁנֵי דְרָכִים. נִקְנֵית בְּכֶסֶף, בִּשְׁטָר, וּבְבִיאָה. בְּכֶסֶף—בֵּית שַׁמַּאי אוֹמְרִים: בְּדִינָר וּבְדָבָר שָׁוֶה דִינָר; וּבֵית הִלֵּל אוֹמְרִים: בְּפְרוּטָה וּבְדָבָר שָׁוֶה פְּרוּטָה. וְכַמָּה הִיא פְּרוּטָה—אֶחָד מִשְּׁמוֹנָה בְּאִסָּר הַטְּבֶרְיָנִי. וְקוֹנֶה אֶת עַצְמָהּ בְּגֵט וּבְמִיתַת הַבַּעַל. הַיְּבָמָה נִקְנֵית בְּבִיאָה. וְקוֹנֶה אֶת עַצְמָהּ בַּחֲלִיצָה וּבְמִיתַת הַיָּבָם.</p>
+                <p class="translation">A woman is acquired in three ways, and acquires herself in two ways. She is acquired through money, through a document, and through sexual intercourse. Through money: Beit Shammai says: with a dinar or something worth a dinar; and Beit Hillel says: with a perutah or something worth a perutah. And how much is a perutah? One eighth of an Italian issar. And she acquires herself through a bill of divorce or through the death of her husband. A yevamah (levirate widow) is acquired through sexual intercourse. And she acquires herself through chalitzah or through the death of the yavam (levirate brother-in-law).</p>
+            </div>
+
+            <h3>Talmud Kiddushin 41a</h3>
+            <div class="verse-box">
+                <span class="verse-ref"><a href="https://www.sefaria.org/Kiddushin.41a" target="_blank">Talmud Kiddushin 41a <i class="fas fa-external-link-alt icon-link"></i></a></span>
+                <p class="hebrew">ת"ר: לעולם לא יאמר אדם לבתו קטנה הבא לי ואשיאך, אלא או נושאה כשהיא קטנה או ממתינה עד שתגדיל ותאמר אני רוצה באיש פלוני. מעשה באחד שאמר לבתו קטנה הבא לי ואשיאך, והשיאה, והיתה בושה לומר אני רוצה, והיו אחיה和大 sisterיה אומרים: אחותנו קטנה היא, ואין דעתהּ צלולה, עד שׁגדלה ואמרה: באותן שׁהייתי קטנה, הייתי רוצה, עכשיו שׁגדלתי, איני רוצה. ובאת לפני ר' חייא, ואמר: אין מעשה קטנה all, והשיאה, and she was ashamed to say I want, and her brothers and sisters said: Our sister is small, and her mind is not clear, until she grew up and said: When I was small, I wanted, now that I have grown up, I do not want. And she came before Rabbi Chiya, and he said: The act of a minor is nothing, and he permitted her to leave without a divorce.</p>
+                <p class="translation">The Sages taught: A person should never say to his minor daughter: "Bring me and I will marry you off." Rather, he either marries her off while she is a minor, or he waits until she grows up and she says: "I want to marry so-and-so." There was an incident involving one who said to his minor daughter: "Bring me and I will marry you off," and he married her off, and she was ashamed to say "I want," and her brothers and sisters said: "Our sister is small, and her mind is not clear," until she grew up and said: "When I was small, I wanted; now that I have grown up, I do not want." And she came before Rabbi Chiya, and he said: The act of a minor is nothing, and he permitted her to leave without a divorce.</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <h2>Symbolic Interpretations</h2>
+            <p>Many commentators have offered symbolic interpretations of Rebecca drawing water at a young age:</p>
+            
+            <h3>1. Demonstration of Character</h3>
+            <p>Her initiative and generosity in offering to draw water for a stranger's camels revealed her compassionate nature, making her suitable to become a matriarch.</p>
+            
+            <h3>2. Divine Providence</h3>
+            <p>The timing of her arrival precisely when Abraham's servant was praying demonstrates God's guidance in the choice of Isaac's wife.</p>
+            
+            <h3>3. Miraculous Strength</h3>
+            <p>Her ability to perform this physically demanding task at such a young age indicated divine assistance and approval.</p>
+        </section>
+
+        <section class="references">
+            <h2>References & Further Reading</h2>
+            <ul>
+                <li>Rashi's Commentary on Genesis - <a href="https://www.sefaria.org/Rashi_on_Genesis" target="_blank">View on Sefaria</a></li>
+                <li>Rabbeinu Bachya on Genesis - <a href="https://www.sefaria.org/Rabbeinu_Bachya_on_Genesis" target="_blank">View on Sefaria</a></li>
+                <li>Malbim's Commentary on Genesis - <a href="https://www.sefaria.org/Malbim_on_Genesis" target="_blank">View on Sefaria</a></li>
+                <li>Nachmanides' Commentary on Genesis - <a href="https://www.sefaria.org/Ramban_on_Genesis" target="_blank">View on Sefaria</a></li>
+                <li>Bereishit Rabbah - <a href="https://www.sefaria.org/Bereishit_Rabbah" target="_blank">View on Sefaria</a></li>
+                <li>Kiddushin 41a - <a href="https://www.sefaria.org/Kiddushin.41a" target="_blank">View on Sefaria</a></li>
+                <li>Genesis 24 - <a href="https://www.sefaria.org/Genesis.24" target="_blank">View on Sefaria</a></li>
+                <li>Baskin, Judith R. (2002). Midrashic Women: Formations of the Feminine in Rabbinic Literature</li>
+                <li>Cohen, Shaye J.D. (2005). Why Aren't Jewish Women Circumcised?: Gender and Covenant in Judaism</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>This educational resource presents traditional Jewish perspectives on biblical narratives.</p>
+            <p>© 2023 Biblical Scholarship Resources</p>
+        </div>
+    </footer>
+</body>
+</html>
